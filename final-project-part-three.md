@@ -2,7 +2,7 @@
 
 # The final data story
 > Click the link below in order to utilize the interactive map, table, and search tool. This will let you know which counties in New York are higher need based on lower median income, higher percent of seniors[65+], and lower percent of seniors living with others. 
-> https://preview.shorthand.com/WqszpGTRbN5QNAUO
+> [The Health and Financial Costs of Social Isolation for Older New Yorkers Means Legislators Should Implement Anti-Isolation Programs](https://preview.shorthand.com/WqszpGTRbN5QNAUO) 
 
 # Changes made since Part II and Final design decisions
 ## CDC Template for Standardizing Rates
