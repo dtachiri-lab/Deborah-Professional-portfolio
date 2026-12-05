@@ -1,4 +1,4 @@
-| [home page](https://cmustudent.github.io/tswd-portfolio-templates/) | [data viz examples](dataviz-examples) | [critique by design](critique-by-design) | [final project I](final-project-part-one) | [final project II](final-project-part-two) | [final project III](final-project-part-three) | 
+| [home page](https://cmustudent.github.io/tswd-portfolio-templates/) | [critique by design](critique-by-design) | [final project I](final-project-part-one) | [final project II](final-project-part-two) | [final project III](final-project-part-three) | 
 
 # Outline 
 With a focus on 2024, this project focuses on identifying high need counties in New York. The goal is to provide New York legislators with actionable information on which counties require high financial resources. This is a resource legislators can utilize to advocate for bills and more funding of research supported interventions. Interventions will focus on how to intervene for low income seniors and those with social isolation or living alone. 
