@@ -1,40 +1,26 @@
 | [home page](https://cmustudent.github.io/tswd-portfolio-templates/) | [data viz examples](dataviz-examples) | [critique by design](critique-by-design) | [final project I](final-project-part-one) | [final project II](final-project-part-two) | [final project III](final-project-part-three) |
 
 # The final data story
-> Include a link to your final data story on Shorthand, Esri StoryMaps, etc. here. 
+> Click the link below in order to utilize the interactive map, table, and search tool. This will let you know which counties in New York are higher need based on lower median income, higher percent of seniors[65+], and lower percent of seniors living with others. 
+> https://preview.shorthand.com/WqszpGTRbN5QNAUO
 
-Text here!
+# Changes made since Part II and Final design decisions
+## CDC Template for Standardizing Rates
+> The template for standardizing and percentling different need indicators into a readable, standardized figure is the CDC SVI method. was utilized to provide a comparative analysis of percentiles. For each of the three need indicators, they were standardized utilizing PercentRank in Excell into the range of 0 to 1, with higher values indicating higher need.
+> All indicator rates were then added / overlapped excel together and PercentRank was utilized again to answer the question "on all need indicators, which counties are highest need". This final value, accounting for all indicators, is what allows need based ranking for each county. Counties were then divided into four levels. 0 to .24 is low need, 25 to 49 is  low moderate, 50 to 74 is high moderate and 75 to 100 is high need.
+## Visuals Made and Why
+> I created map with the standardized figure of all need indicators so legislators can visually understand which regions are higher need.
+> The table was created was created ranking high to low need counties. This allows legislators to easily evaluate which are the top five or ten high need counties at a glance.
+> The search tool, linked to both the map and table, is for interactive and usability purposes. Legislators can isolate high need counties through the search tool, as well as isolating one county for a deeper look into one county. 
 
-# Changes made since Part II
-> I utilized CDC
-> I created map
-> Table was created
-> Search tool for usabable
-> 
-
-Text here!
 
 ## The audience
-Legislators in New York.Talk about who you identified as the audience for your final data story.  Include any other information you've used that helped you narrow the focus (e.g. insights from your interviews, personas, etc.).  Note any specific adjustments you made to your final project to make it work for your audience.
-
-Text here!
-
-## Final design decisions
-> You can specifically break out your design decisions here, or include it under *Changes made since Part II* and delete this section. Talk about the design decisions you had to make along the way, and reflect on anything in particular that stands out to you that you learned working through the process.  Include any other information that helps round out your data story. 
-
-Text here!
-
-## References
-> **You should have already included detailed references on your Shorthand story** - if so, you do not need to list them twice, unless you used additional references for specific to your writeup. Use this section to capture any additional special notes or information necessary. If there is additional information for your shorthand readers that you've placed on this page, link from Shorthand to this page. Make sure to double-check that you aren't using copyright material and that you have added / updated any citations or other content that you used to create your data story.  Make sure you have cited external sources correctly.
+The audience are legislators in New York. Throughout discussion with previous policy workers, I began to understand that legislators would prefer a tool and easy visual that they can have actionable information with. The need indicator search tool and map does exactly this. Additionally, the ranked table allows legislators a easy resource to understand which counties are highest need. 
 
 ## AI acknowledgements
-> If you used AI to help you complete this assignment (within the parameters of the instruction and course guidelines), detail your use of AI for this assignment here.
-
-Text here!
+> The AI companion in Shorthand was utilized for formatting and photo finding. 
 
 # Final thoughts
-> You can summarize any final thoughts / reflections that don't fit well in the previous sections here.  How did it go?  What did you run out of time for, or wish you had a chance to revisit?  What were you most excited about?  Include any final reflections as you think they might help us understand your process.  If you already included such reflections elsewhere, you can delete this section. 
-
-Text here!
+I enjoyed this project, however, I was dissappointment by the fact that limited data also limited the story I could tell. I wish I had data about what services each county has in order to see how that effects that need based ranking.   
 
 
